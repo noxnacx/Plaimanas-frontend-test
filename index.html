@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plaimanas - Frontend Test</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="header-bg"></div>
+
+    <header id="site-header">
+        <div class="nav-left">
+            <div class="dropdown-click">
+                <button id="lang-toggle-btn">TH - THB ▾</button>
+                <ul id="lang-menu" class="dropdown-content">
+                    <li><a href="#">$US - USD$</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="nav-center-mobile">
+            <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Toggle Menu">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </div>
+
+        <nav class="nav-center desktop-menu">
+            <a href="#">WOMEN</a>
+            <a href="#">COLLECTIONS</a>
+            <div class="editorial-hover-container" id="editorial-trigger">
+                <a href="#" class="hover-link">EDITORIAL</a>
+                <div class="mega-menu-overlay"></div>
+                <div class="mega-menu-content">
+                    <span class="mega-title">EDITORIAL</span>
+                    <a href="#">A.S.C</a>
+                    <a href="#">BAZAAR</a>
+                    <a href="#">ELLE</a>
+                    <a href="#">GQ</a>
+                </div>
+            </div>
+            <a href="#">NEWS</a>
+            <a href="#">STORIES</a>
+        </nav>
+
+        <div class="nav-right">
+            <a href="#">SIGN IN</a>
+            <a href="#" class="cart-icon" aria-label="Shopping Cart">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter">
+                    <path d="M5.5 6h13l1.5 15H4L5.5 6z"/>
+                    <path d="M9 6V4a3 3 0 0 1 6 0v2"/>
+                </svg>
+            </a>
+        </div>
+    </header>
+
+    <div class="logo-container" id="logo-container">
+        <h1 id="main-logo">PLAIMANAS</h1>
+    </div>
+
+    <div class="mobile-menu-overlay" id="mobile-menu-overlay">
+        <nav class="mobile-nav">
+            <a href="#">WOMEN</a>
+            <a href="#">COLLECTIONS</a>
+            <div class="mobile-dropdown">
+                <a href="#" id="mobile-editorial-btn">EDITORIAL ▾</a>
+                <div class="mobile-sub-menu" id="mobile-editorial-menu">
+                    <a href="#">A.S.C</a>
+                    <a href="#">BAZAAR</a>
+                    <a href="#">ELLE</a>
+                    <a href="#">GQ</a>
+                    <a href="#">L'OFFICIAL THAILAND</a>
+                    <a href="#">NUMERO</a>
+                    <a href="#">VOGUE</a>
+                </div>
+            </div>
+            <a href="#">NEWS</a>
+            <a href="#">STORIES</a>
+        </nav>
+        <div class="mobile-footer-logo">PLAIMANAS</div>
+    </div>
+
+    <section class="hero-section">
+        <video class="hero-media" autoplay loop muted playsinline>
+            <source src="assets/plaimanas-campaign-hero.mp4" type="video/mp4">
+        </video>
+    </section>
+
+    <section class="sticky-section">
+        <div class="showcase-inner new-showcase">
+            <img src="assets/showcase-new-arrival.jpg" alt="New Arrival" class="showcase-media">
+            <h2 class="sticky-title">NEW</h2>
+        </div>
+        <div class="section-desc">
+            <h3>Sed egestas, nibh a condimentum imperdiet</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam ornare, nisl non rhoncus commodo, turpis elit ultricies justo, vitae molestie quam justo ut lacus. Proin vitae</p>
+        </div>
+    </section>
+
+    <section class="sticky-section">
+        <div class="showcase-inner bestseller-showcase">
+            <video class="showcase-media" autoplay loop muted playsinline>
+                <source src="assets/showcase-bestseller-video.webm" type="video/webm">
+            </video>
+            <h2 class="sticky-title">BESTSELLER</h2>
+        </div>
+        <div class="section-desc">
+            <h3>Sed egestas, nibh a condimentum imperdiet</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam ornare, nisl non rhoncus commodo, turpis elit ultricies justo, vitae molestie quam justo ut lacus. Proin vitae</p>
+        </div>
+    </section>
+
+    <section class="collections">
+        <div class="collection-item full">
+            <img src="assets/collection-01-ocean.jpg" alt="Collection 01" class="default-media">
+            <video src="assets/colection-01-hover.webm" class="hover-media" autoplay loop muted playsinline></video>
+            <h2>COLLECTION 01</h2>
+        </div>
+        <div class="collection-grid">
+            <div class="collection-item half">
+                <img src="assets/collection-02-silver-teeth.jpg" alt="Collection 02" class="default-media">
+                <img src="assets/collection-02-silver-teeth-hover.jpg" alt="Collection 02 Hover" class="hover-media">
+                <h2>COLLECTION <span class="mobile-wrap">02</span></h2>
+            </div>
+            <div class="collection-item half">
+                <img src="assets/collection-03-grey-flower.jpg" alt="Collection 03" class="default-media">
+                <img src="assets/collection-02-silver-teeth-hover.jpg" alt="Collection 03 Hover" class="hover-media">
+                <h2>COLLECTION <span class="mobile-wrap">03</span></h2>
+            </div>
+        </div>
+    </section>
+
+    <section class="marquee-section">
+        <div class="marquee-content">
+            <span>
+                <svg class="pixel-arrow" viewBox="0 0 16 16" fill="currentColor" shape-rendering="crispEdges">
+                    <path d="M8,5 h-2 v1 h-2 v1 h-2 v2 h2 v1 h2 v1 h2 v-2 h6 v-2 h-6 z"/>
+                </svg>
+                BEST SELLING 
+                <svg class="pixel-arrow" viewBox="0 0 16 16" fill="currentColor" shape-rendering="crispEdges">
+                    <path d="M8,5 h2 v1 h2 v1 h2 v2 h-2 v1 h-2 v1 h-2 v-2 h-6 v-2 h6 z"/>
+                </svg>
+                NEW ARRIVAL 
+                <svg class="pixel-arrow" viewBox="0 0 16 16" fill="currentColor" shape-rendering="crispEdges">
+                    <path d="M8,5 h-2 v1 h-2 v1 h-2 v2 h2 v1 h2 v1 h2 v-2 h6 v-2 h-6 z"/>
+                </svg>
+                BEST SELLING 
+                <svg class="pixel-arrow" viewBox="0 0 16 16" fill="currentColor" shape-rendering="crispEdges">
+                    <path d="M8,5 h2 v1 h2 v1 h2 v2 h-2 v1 h-2 v1 h-2 v-2 h-6 v-2 h6 z"/>
+                </svg>
+                NEW ARRIVAL 
+            </span>
+            <span>
+                <svg class="pixel-arrow" viewBox="0 0 16 16" fill="currentColor" shape-rendering="crispEdges">
+                    <path d="M8,5 h-2 v1 h-2 v1 h-2 v2 h2 v1 h2 v1 h2 v-2 h6 v-2 h-6 z"/>
+                </svg>
+                BEST SELLING 
+                <svg class="pixel-arrow" viewBox="0 0 16 16" fill="currentColor" shape-rendering="crispEdges">
+                    <path d="M8,5 h2 v1 h2 v1 h2 v2 h-2 v1 h-2 v1 h-2 v-2 h-6 v-2 h6 z"/>
+                </svg>
+                NEW ARRIVAL 
+                <svg class="pixel-arrow" viewBox="0 0 16 16" fill="currentColor" shape-rendering="crispEdges">
+                    <path d="M8,5 h-2 v1 h-2 v1 h-2 v2 h2 v1 h2 v1 h2 v-2 h6 v-2 h-6 z"/>
+                </svg>
+                BEST SELLING 
+                <svg class="pixel-arrow" viewBox="0 0 16 16" fill="currentColor" shape-rendering="crispEdges">
+                    <path d="M8,5 h2 v1 h2 v1 h2 v2 h-2 v1 h-2 v1 h-2 v-2 h-6 v-2 h6 z"/>
+                </svg>
+                NEW ARRIVAL 
+            </span>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="feature-box">
+            <h4>WORLDWIDE SHIPPING</h4>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam ornare, nisl non rhoncus commodo, turpis elit ultricies justo, vitae molestie quam justo ut lacus. Proin vitae</p>
+        </div>
+        <div class="feature-box">
+            <h4>CUSTOMER SERVICE</h4>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam ornare, nisl non rhoncus commodo, turpis elit ultricies justo, vitae molestie quam justo ut lacus. Proin vitae</p>
+        </div>
+        <div class="feature-box">
+            <h4>SECURE PAYMENT</h4>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam ornare, nisl non rhoncus commodo, turpis elit ultricies justo, vitae molestie quam justo ut lacus. Proin vitae</p>
+        </div>
+    </section>
+
+    <section class="faq-section">
+        <h2>FREQUENTLY ASKED QUESTIONS</h2>
+        <p class="sub-head">Lorem ipsum dolor sit amet, consectetur adipiscing elit.<br>Nam ornare, nisl non rhoncus commodo.</p>
+        
+        <div class="faq-tabs">
+            <button class="tab-btn" data-target="orders">ORDERS</button>
+            <button class="tab-btn" data-target="shipping">SHIPPING</button>
+            <button class="tab-btn active" data-target="returns">RETURNS & EXCHANGES</button>
+            <button class="tab-btn" data-target="sizing">SIZING & PRODUCTS</button>
+        </div>
+
+        <div class="faq-content-container">
+            <div id="orders" class="faq-group">
+                <div class="accordion-item">
+                    <button class="accordion-header">HOW CAN I TRACK MY ORDER? <span class="icon">⌄</span></button>
+                    <div class="accordion-content"><div class="accordion-inner">You will receive a tracking link via email once your order has shipped.</div></div>
+                </div>
+            </div>
+            <div id="shipping" class="faq-group">
+                <div class="accordion-item">
+                    <button class="accordion-header">DO YOU OFFER INTERNATIONAL SHIPPING? <span class="icon">⌄</span></button>
+                    <div class="accordion-content"><div class="accordion-inner">Yes, we offer shipping worldwide. Shipping costs will apply.</div></div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-header">HOW LONG DOES DELIVERY TAKE? <span class="icon">⌄</span></button>
+                    <div class="accordion-content"><div class="accordion-inner">Delivery times vary depending on your location and selected shipping method.</div></div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-header">HOW CAN I TRACK MY ORDER? <span class="icon">⌄</span></button>
+                    <div class="accordion-content"><div class="accordion-inner">You can track your order using the tracking number provided in your shipping confirmation email.</div></div>
+                </div>
+            </div>
+            <div id="returns" class="faq-group active">
+                <div class="accordion-item">
+                    <button class="accordion-header">WHAT IS YOUR RETURN POLICY? <span class="icon">⌄</span></button>
+                    <div class="accordion-content"><div class="accordion-inner">Items can be returned within 14 days of receipt, provided they are unworn, unwashed, and in original condition with tags attached.</div></div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-header">CAN I EXCHANGE FOR A DIFFERENT SIZE? <span class="icon">⌄</span></button>
+                    <div class="accordion-content"><div class="accordion-inner">Yes, exchanges are subject to stock availability. Please contact customer service.</div></div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-header">ARE SALE ITEMS REFUNDABLE? <span class="icon">⌄</span></button>
+                    <div class="accordion-content"><div class="accordion-inner">Sale items are final and cannot be refunded.</div></div>
+                </div>
+            </div>
+            <div id="sizing" class="faq-group">
+                <div class="accordion-item">
+                    <button class="accordion-header">WHERE CAN I FIND THE SIZE GUIDE? <span class="icon">⌄</span></button>
+                    <div class="accordion-content"><div class="accordion-inner">You can find the size guide on each product page.</div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="section-wrapper white-bg">
+        <section class="contact-section">
+            <div class="contact-content-inner">
+                <div class="contact-text">
+                    <h2>MAKE AN<br>INQUIRY</h2>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam ornare, nisl non rhoncus commodo.</p>
+                </div>
+                <form class="contact-form">
+                    <div class="radio-group">
+                        <label class="custom-radio-label">
+                            <input type="radio" name="type" checked>
+                            <span class="checkmark"></span>
+                            Onsite
+                        </label>
+                        <label class="custom-radio-label">
+                            <input type="radio" name="type">
+                            <span class="checkmark"></span>
+                            Hybrid
+                        </label>
+                    </div>
+                    <div class="input-grid">
+                        <div class="input-wrap">
+                            <label>Full name*</label>
+                            <input type="text" required>
+                        </div>
+                        <div class="input-wrap">
+                            <label>Email*</label>
+                            <input type="email" value="Plaimanas@gmail.com" required>
+                        </div>
+                        <div class="input-wrap">
+                            <label>Phone Number*</label>
+                            <input type="tel" required>
+                        </div>
+                        <div class="input-wrap select-wrap">
+                            <label>Select Subject*</label>
+                            <select required>
+                                <option value="" disabled selected></option>
+                                <option value="1">General inquiry</option>
+                                <option value="2">Job Application</option>
+                                <option value="3">Media & Press</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-footer">
+                        <label class="terms"><input type="checkbox" required> I agree to all terms & conditions</label>
+                        <button type="submit" class="send-btn">SEND</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <div class="homepage-container">
+            <a href="#" id="back-to-top" class="homepage-link">HOMEPAGE</a>
+        </div>
+    </div>
+
+    <div class="section-wrapper gray-bg">
+        <footer id="site-footer">
+            <div class="footer-content-inner">
+                <div class="footer-main-grid">
+                    <div class="footer-col">
+                        <h5>ABOUT</h5>
+                        <a href="#">Women</a>
+                        <a href="#">Collections</a>
+                        <a href="#">Editorial</a>
+                        <a href="#">Stories</a>
+                    </div>
+                    <div class="footer-col">
+                        <h5>HELP</h5>
+                        <a href="#">Payment Notification</a>
+                        <a href="#">Customer Service</a>
+                        <a href="#">FAQ</a>
+                    </div>
+                    <div class="footer-col">
+                        <h5>SOCIAL</h5>
+                        <a href="#">Instagram</a>
+                        <a href="#">Facebook</a>
+                    </div>
+                    <div class="footer-col">
+                        <h5>LEGAL</h5>
+                        <a href="#">Terms & Conditions</a>
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Cookies Policy</a>
+                    </div>
+                    
+                    <div class="footer-newsletter">
+                        <h5>NEWSLETTER</h5>
+                        <input type="email" placeholder="Email">
+                        <button type="button">SUBSCRIBE</button>
+                    </div>
+                </div>
+
+                <div class="footer-bottom-row">
+                    <p class="brand-copy">©PLAIMANAS</p>
+                    <p class="dev-credits">Web by ::*</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
